@@ -1,4 +1,5 @@
-This article introduces how to quickly use Efficient Teacher to tackle your training tasks. The aaproch is based on transfer learning and smi-supervised training of a pre-trained model on a large amount of richly annotated data. First let's review the normal transfer learning process:
+This article introduces how to quickly use Efficient Teacher to tackle your training tasks. The aproch is based on transfer learning and smi-supervised training of a pre-trained model on a large amount of richly annotated data. 
+First let's review the normal transfer learning process:
 ![transfer](https://user-images.githubusercontent.com/4092342/225374574-c1631625-bc7b-4199-858b-352496c2a770.jpg)
 
 
